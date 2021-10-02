@@ -2,7 +2,7 @@
 
 2: [Creating a .prime File](https://github.com/GitbyteMaster/PRIME-Lang/wiki/PDocs-2:-Creating-a-.prime-File)
 
-3: System Functions
+3: [System Functions](https://github.com/GitbyteMaster/PRIME-Lang/wiki/PDocs-3:-System-Functions)
 * 3.1: Displaying Text
 * 3.2: Collecting User Input
 
