@@ -1,6 +1,6 @@
 [1: What is PRIME?](https://github.com/GitbyteMaster/PRIME-Lang/wiki/PDocs-1:-What-is-Prime%3F)
 
-2: Creating a .prime File
+[2: Creating a .prime File](https://github.com/GitbyteMaster/PRIME-Lang/wiki/PDocs-2:-Creating-a-.prime-File)
 
 3: System Functions
 * 3.1: Displaying Text
