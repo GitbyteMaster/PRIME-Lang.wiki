@@ -1,4 +1,4 @@
-[1: What is PRIME](https://github.com/GitbyteMaster/PRIME-Lang/wiki/PDocs-1:-What-is-Prime%3F)
+[1: What is PRIME?](https://github.com/GitbyteMaster/PRIME-Lang/wiki/PDocs-1:-What-is-Prime%3F)
 
 2: Creating a .prime File
 
