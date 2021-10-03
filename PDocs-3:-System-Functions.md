@@ -3,3 +3,4 @@ In this chapter, we will learn basic PRIME functions revolving around the consol
 
 * 3.1: Displaying Text
 * 3.2: Collecting User Input
+* 3.3: System File Interaction
