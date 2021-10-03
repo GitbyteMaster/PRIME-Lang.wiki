@@ -8,6 +8,7 @@
 * 3.3: System File Interaction
    * 3.3.1: Return File Contents (As Str)
    * 3.3.2: Executing Another `.prime` File
+* 3.4: Changing Console Colors
 
 4: Assigning Other Datatypes to Functions
 * 4.1: Strings
