@@ -1,5 +1,5 @@
 ## Displaying Text
-To display text, the built-in `system` module must be imported. To learn how to import the module, click here. The correct syntax of the command is:
+To display text, the built-in `system` module must be imported. To learn how to import the module, click [here](https://github.com/GitbyteMaster/PRIME-Lang/wiki/PDocs-3:-System-Functions). The correct syntax of the command is:
 
 `system.display(*);`
 
