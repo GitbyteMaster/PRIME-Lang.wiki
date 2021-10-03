@@ -7,6 +7,7 @@
 * 3.2: Collecting User Input
 * 3.3: System File Interaction
    * 3.3.1: Return File Contents (As Str)
+   * 3.3.2: Executing Another `.prime` File
 
 4: Assigning Other Datatypes to Functions
 * 4.1: Strings
