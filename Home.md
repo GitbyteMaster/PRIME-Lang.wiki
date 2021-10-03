@@ -5,6 +5,8 @@
 3: [System Functions](https://github.com/GitbyteMaster/PRIME-Lang/wiki/PDocs-3:-System-Functions)
 * 3.1: Displaying Text
 * 3.2: Collecting User Input
+* 3.3: System File Interaction
+   * 3.3.1: Return File Contents (As Str)
 
 4: Assigning Other Datatypes to Functions
 * 4.1: Strings
