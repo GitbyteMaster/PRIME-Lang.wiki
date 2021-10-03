@@ -10,3 +10,9 @@ Currently, the arguments within this function do not affect the output due to a 
 `>` Signifies that the argument is anything but a string. Let's try displaying the input to the console.
 
 ```
+import system
+
+system.input("");
+system.display("Your name is:");
+system.display(>system.input);
+```
