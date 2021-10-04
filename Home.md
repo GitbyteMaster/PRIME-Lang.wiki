@@ -14,3 +14,5 @@
 4: Assigning Other Datatypes to Functions
 * 4.1: Strings
 * 4.2: Function/Variables/Floats
+
+5: Taking Notes
