@@ -11,3 +11,5 @@ a
 note
 */
 ```
+
+Next - [Prime Docs 6: Variable Functions](https://github.com/GitbyteMaster/PRIME-Lang/wiki/PDocs-6:-Variable-Functions)
