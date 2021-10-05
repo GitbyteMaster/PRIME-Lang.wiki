@@ -16,3 +16,5 @@
 * 4.2: Function/Variables/Floats
 
 5: Taking Notes
+
+6: Variable Functions
