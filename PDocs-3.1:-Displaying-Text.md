@@ -19,4 +19,4 @@ system.display(*);
 
 Type in any text surrounded by `"` within the parenthesis and it should display when you execute it. If not, you either must rename the PRIME directory, or you formatted the code wrong. If you don't need to type in anything though, don't! This will lead to an error.
 
-Next - Prime Docs 3.2: Collecting User Input
+Next - [Prime Docs 3.2: Collecting User Input](https://github.com/GitbyteMaster/PRIME-Lang/wiki/PDocs-3.2:-Collecting-User-Input)
