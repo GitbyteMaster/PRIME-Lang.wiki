@@ -13,3 +13,9 @@ system.display(>variable);
 To change a variable's value, it is the same syntax as creating one.
 ```
 var [exact name] = ([new value]);
+```
+To return one variable's value into another's, then just set the value of the first variable to the name of the second, like so:
+```
+var atom = ("1");
+var molecule = (">atom");
+```
