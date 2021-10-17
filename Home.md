@@ -18,3 +18,5 @@
 5: [Taking Notes](https://github.com/GitbyteMaster/PRIME-Lang/wiki/PDocs-5:-Taking-Notes)
 
 6: [Variable Functions](https://github.com/GitbyteMaster/PRIME-Lang/wiki/PDocs-6:-Variable-Functions)
+
+7: Importing Custom Modules
