@@ -23,3 +23,5 @@ Have you been imported?
 I have!
 
 Pres any key to continue...
+```
+Because the module data is added at the very end of the interpreter data, it executes later unless it is just custom functions.
