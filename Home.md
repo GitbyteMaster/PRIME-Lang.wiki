@@ -19,4 +19,4 @@
 
 6: [Variable Functions](https://github.com/GitbyteMaster/PRIME-Lang/wiki/PDocs-6:-Variable-Functions)
 
-7: Importing Custom Modules
+7: [Importing Custom Modules](https://github.com/GitbyteMaster/PRIME-Lang/wiki/PDocs-7:-Importing-Custom-Modules)
