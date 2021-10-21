@@ -16,6 +16,7 @@
 * 4.2: Function/Variables/Floats
 
 5: [Taking Notes](https://github.com/GitbyteMaster/PRIME-Lang/wiki/PDocs-5:-Taking-Notes)
+
 6: [Variable Functions](https://github.com/GitbyteMaster/PRIME-Lang/wiki/PDocs-6:-Variable-Functions)
 * Array Syntax/Items
 7: [Importing Custom Modules](https://github.com/GitbyteMaster/PRIME-Lang/wiki/PDocs-7:-Importing-Custom-Modules)
